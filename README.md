@@ -1,32 +1,56 @@
-# Prabhakar J
+# Prabhakar J — Developer Portfolio
 
-**Computer Science & Engineering (IoT) Student | AI Applications | Full-Stack Development | Data Analytics**
+This repository contains the source code for my personal developer portfolio.
 
-I build practical software projects spanning AI-enabled business applications, real-time systems, IoT and data visualization. I enjoy taking ideas from a problem statement to a working prototype and documenting the engineering decisions along the way.
+**Live website:** https://prabhakar-j-portfolio.vercel.app  
+**Portfolio source:** https://github.com/light337-hub/prabhakar-portfolio  
+**LinkedIn:** https://www.linkedin.com/in/sk-prabhakar/
 
-## Featured projects
+## About
 
-| Project | What it demonstrates | Repository |
-|---|---|---|
-| **AURA** | AI-assisted project management and business intelligence | [project-AURA](https://github.com/light337-hub/project-AURA) |
-| **BIDNEX** | Real-time competition platform with synchronized events | [BIDNEX-V2](https://github.com/light337-hub/BIDNEX-V2) |
-| **AIS Vessel Tracking** | AIS message processing, serial communication and live map updates | See project entry on my [portfolio](https://prabhakar-j-portfolio.vercel.app) |
-| **Power BI Dashboard** | Student/course data visualization | [power-bi](https://github.com/light337-hub/power-bi) |
-| **Gemini Starfighter** | Browser-based interactive game prototype with AI-assisted wave generation | [Project-x](https://github.com/light337-hub/Project-x) |
+I am a Computer Science and Engineering (IoT) student interested in building practical software across AI-enabled applications, full-stack development, real-time systems and data analytics.
 
-## Technologies
+## Selected projects
 
-- **Languages:** Python, JavaScript, C
-- **Backend:** Flask, Node.js, Express
-- **Frontend:** React, HTML, CSS, Bootstrap
-- **Data:** Pandas, NumPy, SQLite, Power BI
-- **Real-time / IoT:** WebSockets, serial communication, AIS/NMEA, Leaflet
-- **AI integrations:** Google Gen AI SDK and applied ML experimentation
+### AURA — AI-powered project management and business intelligence
+An organizational management and decision-support platform covering employee operations, attendance, projects, tasks, reports and analytics.
 
-## Connect
+- Stack: Python, Flask, SQLite, Pandas, NumPy, Chart.js
+- Security improvements are under review in [PR #1](https://github.com/light337-hub/project-AURA/pull/1).
 
-- **Portfolio:** https://prabhakar-j-portfolio.vercel.app
-- **LinkedIn:** https://www.linkedin.com/in/sk-prabhakar/
-- **GitHub:** https://github.com/light337-hub
+### BIDNEX — Real-time technical competition platform
+A college-event competition application with synchronized participant/admin interactions.
 
-> I value readable code, responsible handling of credentials and data, and clear documentation of what is implemented versus what is still in progress.
+- Stack: React, Vite, Node.js, Express, Socket.IO
+- Security improvements are under review in [PR #1](https://github.com/light337-hub/BIDNEX-V2/pull/1).
+
+### AIS Vessel Tracking
+A real-time maritime tracking prototype using AIS message decoding, serial communication, WebSockets and an interactive Leaflet map.
+
+### Power BI Dashboard
+A Power BI report project for student/course data visualization. The PBIX file is available in the [power-bi repository](https://github.com/light337-hub/power-bi).
+
+### Gemini Starfighter
+A browser-based game prototype using React, TypeScript, Canvas and an optional Gemini-powered wave-generation service.
+
+## Technology interests
+
+Python · JavaScript · C · React · Flask · Node.js · Express · SQLite · Pandas · NumPy · Power BI · WebSockets · Leaflet
+
+## Local development
+
+```bash
+npm install
+npm run dev
+npm run build
+```
+
+The portfolio uses React, Vite and React Three Fiber. See `package.json` for the exact dependency versions and scripts.
+
+## Contact
+
+- Portfolio: https://prabhakar-j-portfolio.vercel.app
+- LinkedIn: https://www.linkedin.com/in/sk-prabhakar/
+- GitHub: https://github.com/light337-hub
+
+Project descriptions are intended to summarize the available implementations without implying that every prototype or planned capability is production-ready.
