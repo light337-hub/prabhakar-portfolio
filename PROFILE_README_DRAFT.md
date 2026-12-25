@@ -1,31 +1,32 @@
-# GitHub Profile README draft
-
-A ready-to-copy profile README for the special `light337-hub` profile repository.
-
-See the proposed content below.
-
-## Prabhakar J
+# Prabhakar J
 
 **Computer Science & Engineering (IoT) Student | AI Applications | Full-Stack Development | Data Analytics**
 
-I build practical software projects spanning AI-enabled business applications, real-time systems, IoT and data visualization.
+I build practical software across AI-enabled business applications, full-stack development, real-time systems, IoT and data visualization. I enjoy turning problem statements into working prototypes and documenting engineering decisions.
 
-### Featured projects
+## Featured projects
 
-- [AURA](https://github.com/light337-hub/project-AURA) — AI-assisted project management and business intelligence.
-- [BIDNEX](https://github.com/light337-hub/BIDNEX-V2) — Real-time technical competition platform.
-- [Portfolio](https://github.com/light337-hub/prabhakar-portfolio) — Personal developer portfolio.
-- [Power BI](https://github.com/light337-hub/power-bi) — Student/course data dashboard.
-- [Gemini Starfighter](https://github.com/light337-hub/Project-x) — Browser-based game prototype.
+| Project | Focus | Repository |
+|---|---|---|
+| AURA | AI-assisted project management and business intelligence | [project-AURA](https://github.com/light337-hub/project-AURA) |
+| BIDNEX | Real-time technical competition platform | [BIDNEX-V2](https://github.com/light337-hub/BIDNEX-V2) |
+| Developer Portfolio | Selected projects, skills and case studies | [prabhakar-portfolio](https://github.com/light337-hub/prabhakar-portfolio) |
+| Power BI | Student/course data visualization | [power-bi](https://github.com/light337-hub/power-bi) |
+| Gemini Starfighter | Browser game prototype with AI-assisted wave generation | [Project-x](https://github.com/light337-hub/Project-x) |
 
-### Technology
+## Technology
 
-Python · JavaScript · C · React · Flask · Node.js · Express · SQLite · Power BI · Pandas · NumPy · WebSockets · Leaflet
+- **Languages:** Python, JavaScript, C
+- **Backend:** Flask, Node.js, Express
+- **Frontend:** React, HTML, CSS, Bootstrap
+- **Data:** Pandas, NumPy, SQLite, Power BI
+- **IoT and real-time:** AIS/NMEA, WebSockets, serial communication, Leaflet
+- **AI:** Google Gen AI SDK and applied machine-learning experiments
 
-### Connect
+## Connect
 
 - Portfolio: https://prabhakar-j-portfolio.vercel.app
 - LinkedIn: https://www.linkedin.com/in/sk-prabhakar/
 - GitHub: https://github.com/light337-hub
 
-> I value readable code, responsible handling of credentials and data, and clear documentation of what is implemented versus what is still in progress.
+I value readable code, responsible handling of credentials and data, and clear communication of what is implemented versus still in progress.
