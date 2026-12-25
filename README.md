@@ -1,65 +1,32 @@
-# Prabhakar J — Developer Portfolio
+# Prabhakar J
 
-Personal portfolio showcasing selected work across AI applications, full-stack development, IoT systems and data analytics.
+**Computer Science & Engineering (IoT) Student | AI Applications | Full-Stack Development | Data Analytics**
 
-**Live portfolio:** https://prabhakar-j-portfolio.vercel.app  
-**GitHub:** https://github.com/light337-hub  
-**LinkedIn:** https://www.linkedin.com/in/sk-prabhakar/
+I build practical software projects spanning AI-enabled business applications, real-time systems, IoT and data visualization. I enjoy taking ideas from a problem statement to a working prototype and documenting the engineering decisions along the way.
 
-## Featured work
+## Featured projects
 
-| Project | Focus | Technologies |
+| Project | What it demonstrates | Repository |
 |---|---|---|
-| **AURA** | AI-powered project management and business intelligence | Python, Flask, SQLite, Chronos-2, TabPFN |
-| **BIDNEX** | Real-time technical bidding competition platform | React, Node.js, Express, Socket.IO |
-| **AIS Vessel Tracking** | Maritime tracking with AIS message processing and live map updates | Python, Leaflet, WebSockets, serial communication |
-| **Power BI Dashboard** | Student/course data visualization | Power BI |
+| **AURA** | AI-assisted project management and business intelligence | [project-AURA](https://github.com/light337-hub/project-AURA) |
+| **BIDNEX** | Real-time competition platform with synchronized events | [BIDNEX-V2](https://github.com/light337-hub/BIDNEX-V2) |
+| **AIS Vessel Tracking** | AIS message processing, serial communication and live map updates | See project entry on my [portfolio](https://prabhakar-j-portfolio.vercel.app) |
+| **Power BI Dashboard** | Student/course data visualization | [power-bi](https://github.com/light337-hub/power-bi) |
+| **Gemini Starfighter** | Browser-based interactive game prototype with AI-assisted wave generation | [Project-x](https://github.com/light337-hub/Project-x) |
 
-The portfolio includes project summaries, selected interface previews, technical skills, certificates and contact links. Project status and capabilities are described based on the implementation available in each project repository.
-
-## Technology
+## Technologies
 
 - **Languages:** Python, JavaScript, C
-- **Web:** React, Vite, Flask, Node.js, Express
-- **Data and analytics:** Pandas, NumPy, Power BI, Chart.js
-- **IoT and real-time systems:** AIS/NMEA, serial communication, WebSockets, Leaflet
-- **AI integration:** LLM-backed application workflows and predictive analytics experiments
+- **Backend:** Flask, Node.js, Express
+- **Frontend:** React, HTML, CSS, Bootstrap
+- **Data:** Pandas, NumPy, SQLite, Power BI
+- **Real-time / IoT:** WebSockets, serial communication, AIS/NMEA, Leaflet
+- **AI integrations:** Google Gen AI SDK and applied ML experimentation
 
-## Run locally
+## Connect
 
-**Prerequisites:** Node.js and npm.
+- **Portfolio:** https://prabhakar-j-portfolio.vercel.app
+- **LinkedIn:** https://www.linkedin.com/in/sk-prabhakar/
+- **GitHub:** https://github.com/light337-hub
 
-```bash
-git clone https://github.com/light337-hub/prabhakar-portfolio.git
-cd prabhakar-portfolio
-npm install
-npm run dev
-```
-
-Create a production build:
-
-```bash
-npm run build
-npm run preview
-```
-
-## Project structure
-
-- `src/components/` — reusable interface components and page sections
-- `src/pages/` — portfolio and AURA case-study routes
-- `src/data/` — project content and presentation data
-- `src/three/` — 3D scene components
-- `public/` — static assets, certificates and resume
-
-## Notes
-
-- This repository contains the source for the portfolio website.
-- The live portfolio is hosted separately; deployments should be verified at the live URL.
-- Do not commit private credentials or local environment files.
-- Some project descriptions represent work-in-progress or prototype functionality; consult each project's own README for implementation and setup details.
-
-## Contact
-
-- LinkedIn: https://www.linkedin.com/in/sk-prabhakar/
-- Portfolio: https://prabhakar-j-portfolio.vercel.app
-- GitHub: https://github.com/light337-hub
+> I value readable code, responsible handling of credentials and data, and clear documentation of what is implemented versus what is still in progress.
