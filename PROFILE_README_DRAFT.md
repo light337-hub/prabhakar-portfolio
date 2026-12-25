@@ -2,26 +2,19 @@
 
 **Computer Science & Engineering (IoT) Student | AI Applications | Full-Stack Development | Data Analytics**
 
-I build practical software across AI-enabled business applications, full-stack development, real-time systems, IoT and data visualization. I enjoy turning problem statements into working prototypes and documenting engineering decisions.
+I build practical software projects across AI-enabled business applications, full-stack development, real-time systems, IoT and data visualization.
 
 ## Featured projects
 
-| Project | Focus | Repository |
-|---|---|---|
-| AURA | AI-assisted project management and business intelligence | [project-AURA](https://github.com/light337-hub/project-AURA) |
-| BIDNEX | Real-time technical competition platform | [BIDNEX-V2](https://github.com/light337-hub/BIDNEX-V2) |
-| Developer Portfolio | Selected projects, skills and case studies | [prabhakar-portfolio](https://github.com/light337-hub/prabhakar-portfolio) |
-| Power BI | Student/course data visualization | [power-bi](https://github.com/light337-hub/power-bi) |
-| Gemini Starfighter | Browser game prototype with AI-assisted wave generation | [Project-x](https://github.com/light337-hub/Project-x) |
+- [AURA](https://github.com/light337-hub/project-AURA) — AI-assisted project management and business intelligence.
+- [BIDNEX](https://github.com/light337-hub/BIDNEX-V2) — Real-time technical competition platform.
+- [Portfolio](https://github.com/light337-hub/prabhakar-portfolio) — Personal portfolio and project case studies.
+- [Power BI Dashboard](https://github.com/light337-hub/power-bi) — Student/course data visualization.
+- [Gemini Starfighter](https://github.com/light337-hub/Project-x) — Browser-based interactive game prototype.
 
 ## Technology
 
-- **Languages:** Python, JavaScript, C
-- **Backend:** Flask, Node.js, Express
-- **Frontend:** React, HTML, CSS, Bootstrap
-- **Data:** Pandas, NumPy, SQLite, Power BI
-- **IoT and real-time:** AIS/NMEA, WebSockets, serial communication, Leaflet
-- **AI:** Google Gen AI SDK and applied machine-learning experiments
+Python · JavaScript · C · React · Flask · Node.js · Express · SQLite · Pandas · NumPy · Power BI · WebSockets · Leaflet
 
 ## Connect
 
