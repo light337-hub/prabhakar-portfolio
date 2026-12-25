@@ -1,43 +1,61 @@
 # Prabhakar J — GitHub Portfolio
 
-This repository is the canonical public source for my personal developer portfolio.
-
-**Live website:** https://prabhakar-j-portfolio.vercel.app  
-**Portfolio source:** https://github.com/light337-hub/prabhakar-portfolio  
+**Live portfolio:** https://prabhakar-j-portfolio.vercel.app  
+**GitHub:** https://github.com/light337-hub  
 **LinkedIn:** https://www.linkedin.com/in/sk-prabhakar/
 
 ## About
 
-I am a Computer Science and Engineering (IoT) student interested in building practical software across AI-enabled applications, full-stack development, real-time systems and data analytics.
+Computer Science and Engineering (IoT) student focused on building practical projects across AI-enabled applications, business intelligence, full-stack development and real-time systems.
 
-## Selected projects
+## Featured projects
 
-### AURA — AI-powered project management and business intelligence
-An organizational management and decision-support platform covering employee operations, attendance, projects, tasks, reports and analytics.
+The projects below are ordered by portfolio importance and the breadth of their implementation.
+
+### 1. AURA — AI-powered project management and business intelligence
+
+An enterprise-style decision-support platform covering employee operations, attendance, projects, tasks, reporting and business analytics.
 
 - Stack: Python, Flask, SQLite, Pandas, NumPy and Chart.js
-- Security improvements are under review in [AURA PR #1](https://github.com/light337-hub/project-AURA/pull/1).
+- Repository: https://github.com/light337-hub/project-AURA
+- Security hardening is proposed for review in [PR #2](https://github.com/light337-hub/project-AURA/pull/2).
 
-### BIDNEX — Real-time technical competition platform
-A college-event competition platform with synchronized participant and admin interactions.
+### 2. BIDNEX — Real-time technical competition platform
+
+A college-event platform with participant and administrator workflows and synchronized real-time interactions.
 
 - Stack: React, Vite, Node.js, Express and Socket.IO
-- Security improvements are under review in [BIDNEX PR #1](https://github.com/light337-hub/BIDNEX-V2/pull/1).
+- Repository: https://github.com/light337-hub/BIDNEX-V2
+- Security hardening is proposed for review in [PR #2](https://github.com/light337-hub/BIDNEX-V2/pull/2).
 
-### AIS Vessel Tracking
-A real-time maritime tracking prototype using AIS message decoding, serial communication, WebSockets and an interactive Leaflet map.
+### 3. AIS Vessel Tracking System
 
-### Power BI Dashboard
-A Power BI report project for student/course data visualization. The PBIX file is available in the [power-bi repository](https://github.com/light337-hub/power-bi).
+A maritime tracking prototype using AIS message decoding, serial communication, WebSockets and an interactive Leaflet map.
 
-### Gemini Starfighter
-A browser-based game prototype using React, TypeScript, Canvas and an optional Gemini-powered wave-generation service. Client-side API-key handling still requires a server-side proxy before production deployment.
+- Stack: Python, AIS/NMEA, pyserial, WebSockets and Leaflet
+- Repository: available in the GitHub projects collection.
 
-## Technology interests
+### 4. Power BI Dashboard
 
-Python · JavaScript · C · React · Flask · Node.js · Express · SQLite · Pandas · NumPy · Power BI · WebSockets · Leaflet
+A Power BI report project focused on student/course data visualization.
+
+- Repository: https://github.com/light337-hub/power-bi
+
+### 5. Gemini Starfighter
+
+A browser-based game prototype using React, TypeScript and Canvas, with a Gemini-powered wave-generation feature.
+
+- Stack: React, TypeScript, Vite and Gemini API
+- Repository: https://github.com/light337-hub/Project-x
+- Server-side API-key handling is proposed for review in [PR #1](https://github.com/light337-hub/Project-x/pull/1).
+
+## Technology
+
+Python · JavaScript · TypeScript · React · Flask · Node.js · Express · SQLite · Pandas · NumPy · Power BI · WebSockets · Leaflet
 
 ## Local development
+
+For the portfolio application:
 
 ```bash
 npm install
@@ -45,7 +63,7 @@ npm run dev
 npm run build
 ```
 
-The portfolio uses React, Vite and React Three Fiber. See `package.json` for exact dependency versions and scripts.
+See the repository's `package.json` for exact scripts and dependencies.
 
 ## Contact
 
@@ -53,4 +71,4 @@ The portfolio uses React, Vite and React Three Fiber. See `package.json` for exa
 - LinkedIn: https://www.linkedin.com/in/sk-prabhakar/
 - GitHub: https://github.com/light337-hub
 
-Project descriptions summarize available implementations without implying that every prototype or planned capability is production-ready.
+Project descriptions distinguish implemented prototypes from security changes that are still awaiting review and merge.
